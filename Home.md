@@ -1,1 +1,3 @@
 Welcome to the rocksdb-kv-transactions wiki!
+
+You might want to start with the [Logbook](https://github.com/paolino/rocksdb-kv-transactions/wiki/log) which is the project's journal where developers take notes of their progress, insights, setbacks, joys, tears...

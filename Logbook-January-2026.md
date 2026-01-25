@@ -28,9 +28,20 @@
 
 ### Snapshot support (PV)
 
+- Contributed upstream fixes to [jprupp/rocksdb-haskell][rocksdb-haskell]:
+    - Opened PR [feat: add snapshot-aware iterator support #11][rh-11]
+        - Fixed use-after-free bug in `createSnapshot` (ReadOpts was destroyed before function returned)
+        - Added `createReadOpts`/`destroyReadOpts` for manual ReadOpts management
+        - Added snapshot-aware iterator functions: `withIterSnap`, `withIterSnapCF`, `createIteratorSnap`
+    - Opened PR [feat: add nix flake for development #12][rh-12]
+        - Added flake.nix with GHC 9.8.4, cabal, HLS, fourmolu, hlint, hoogle
 - Added snapshot-aware iterator support
     - Iterators can now be created from database snapshots for consistent reads
 - Added snapshot support to Query interpreter for atomic reads
     - Queries can now run against a consistent snapshot of the database
 - Added snapshot consistency tests for Query interpreter
     - Tests verify that concurrent writes don't affect snapshot reads
+
+[rocksdb-haskell]: https://github.com/jprupp/rocksdb-haskell
+[rh-11]: https://github.com/jprupp/rocksdb-haskell/pull/11
+[rh-12]: https://github.com/jprupp/rocksdb-haskell/pull/12

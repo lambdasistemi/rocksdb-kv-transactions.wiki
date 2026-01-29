@@ -42,6 +42,28 @@
 - Added snapshot consistency tests for Query interpreter
     - Tests verify that concurrent writes don't affect snapshot reads
 
+## Wednesday 29th
+
+### Hackage readiness (PV)
+
+- Created [hackage milestone][m-hackage] with tracking issues
+- Completed all Hackage requirements:
+    - Added homepage, bug-reports, stability, copyright to cabal metadata
+    - Added README.md to extra-doc-files
+    - Added source-repository section
+    - Added version bounds on all dependencies
+    - Haddock docs already present on all exported modules
+    - `cabal check` now passes with no errors or warnings
+- Closed issues [#2][i2], [#3][i3], [#4][i4], [#5][i5]
+- Opened [#6][i6] to track upstream dependency on [jprupp/rocksdb-haskell#11][rh-11]
+- Updated GitHub repo metadata with description and topics
+
+[m-hackage]: https://github.com/paolino/rocksdb-kv-transactions/milestone/1
+[i2]: https://github.com/paolino/rocksdb-kv-transactions/issues/2
+[i3]: https://github.com/paolino/rocksdb-kv-transactions/issues/3
+[i4]: https://github.com/paolino/rocksdb-kv-transactions/issues/4
+[i5]: https://github.com/paolino/rocksdb-kv-transactions/issues/5
+[i6]: https://github.com/paolino/rocksdb-kv-transactions/issues/6
 [rocksdb-haskell]: https://github.com/jprupp/rocksdb-haskell
 [rh-11]: https://github.com/jprupp/rocksdb-haskell/pull/11
 [rh-12]: https://github.com/jprupp/rocksdb-haskell/pull/12

@@ -1,26 +1,20 @@
-## Tuesday 24th
+# Logbook — February 2026
 
-### Snapshot-backed transactions (PV)
+## Monday 24th
 
-Issue: [#7][i7]
+### Snapshot transactions (PV)
 
-- Merged [feat: snapshot-backed transactions and speculation #8][8]
-- Merged [feat: snapshot-backed transactions and iterators #9][9] — snapshot-backed transactions for atomic reads, speculative trie support
-- Merged [docs: snapshot isolation and speculation #10][10]
-- Closed [#7][i7]
+- Merged [snapshot-backed transactions and iterators #9][9]
+- Merged [snapshot isolation and speculation docs #10][10]
 
-## Friday 27th
+## Thursday 27th
 
-### Column mapping (PV)
+### Cross-column composition (PV)
 
-Issue: [#11][i11]
-
-- Merged [feat: add mapColumns for cross-column-type composition #12][12] — `mapColumns` to re-interpret transactions across column types
+- Merged [add mapColumns for cross-column-type composition #12][12]
 - Closed [#11][i11]
 
-[8]: https://github.com/paolino/rocksdb-kv-transactions/pull/8
-[9]: https://github.com/paolino/rocksdb-kv-transactions/pull/9
-[10]: https://github.com/paolino/rocksdb-kv-transactions/pull/10
-[12]: https://github.com/paolino/rocksdb-kv-transactions/pull/12
-[i7]: https://github.com/paolino/rocksdb-kv-transactions/issues/7
-[i11]: https://github.com/paolino/rocksdb-kv-transactions/issues/11
+[9]: https://github.com/lambdasistemi/rocksdb-kv-transactions/pull/9
+[10]: https://github.com/lambdasistemi/rocksdb-kv-transactions/pull/10
+[12]: https://github.com/lambdasistemi/rocksdb-kv-transactions/pull/12
+[i11]: https://github.com/lambdasistemi/rocksdb-kv-transactions/issues/11
